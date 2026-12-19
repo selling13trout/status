@@ -1,0 +1,62 @@
+{
+  "updated": "2026-12-19T16:08:50Z",
+  "services": [
+    {
+      "name": "Firewall",
+      "up": true,
+      "latency_ms": 1,
+      "uptime_30d": 100.0
+    },
+    {
+      "name": "DNS / ad blocking",
+      "up": true,
+      "latency_ms": 0,
+      "uptime_30d": 100.0
+    },
+    {
+      "name": "Remote access",
+      "up": true,
+      "latency_ms": 1,
+      "uptime_30d": 100.0
+    },
+    {
+      "name": "Hypervisor",
+      "up": true,
+      "latency_ms": 1,
+      "uptime_30d": 100.0
+    },
+    {
+      "name": "Minecraft",
+      "up": true,
+      "latency_ms": 1,
+      "uptime_30d": 100.0
+    },
+    {
+      "name": "High scores",
+      "up": true,
+      "latency_ms": 7,
+      "uptime_30d": 100.0
+    },
+    {
+      "name": "Threat detection",
+      "up": true,
+      "latency_ms": 171,
+      "uptime_30d": 91.64
+    }
+  ],
+  "host": {
+    "cpu_pct": 1,
+    "mem_pct": 80,
+    "storage_pct": 37,
+    "vms_running": 8,
+    "uptime_days": 2.0
+  },
+  "security": {
+    "ids_mode": "prevent",
+    "alerts_24h": 357,
+    "high_24h": 32,
+    "blocked_24h": 0,
+    "agents_active": 8,
+    "agents_total": 9
+  }
+}
